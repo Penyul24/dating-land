@@ -1,1 +1,94 @@
-# dating-land
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Find Singles Near You</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff4b6e, #ff7a18);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(0,0,0,0.4);
+    border-radius: 15px;
+    padding: 25px;
+}
+
+h1 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.button {
+    display: block;
+    background: #00e676;
+    color: black;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.button:hover {
+    background: #00c853;
+}
+
+.small {
+    font-size: 12px;
+    margin-top: 15px;
+    opacity: 0.8;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>Find Singles Near You</h1>
+
+<p>
+There are many local singles waiting to chat.  
+Confirm your age to continue.
+</p>
+
+<a href="[https://YOUR-CPA-LINK-HERE](https://chhijhf.hubsmartt.com/s/9a24608a59183?track=tukyu)" class="button">
+Yes, I am 18+
+</a>
+
+<a href="[https://YOUR-CPA-LINK-HERE](https://chhijhf.hubsmartt.com/s/9a24608a59183?track=tukyu)" class="button">
+Enter Now
+</a>
+
+<p class="small">
+You must be 18+ to enter this site.
+</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
